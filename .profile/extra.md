@@ -1,0 +1,1 @@
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive-official/contributions-dark.svg"><img src="assets/expressive-official/contributions-light.svg" width="100%" alt="GitHub contributions — animated snake, yearly contribution totals, active days, busiest day, and monthly activity"></picture>
