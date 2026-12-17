@@ -24,4 +24,3 @@
 <a href="https://metawka.github.io/expressive-profile/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive-official/credit-dark.svg"><img src="assets/expressive-official/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
 </div>
-
