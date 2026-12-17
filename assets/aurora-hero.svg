@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310" role="img" aria-labelledby="title desc">
+<title id="title">Dilanga Malshan — AI and software engineering</title><desc id="desc">Animated midnight aurora, a luminous orbit and engineering identity.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10162b"/><stop offset=".58" stop-color="#090c19"/><stop offset="1" stop-color="#16102a"/></linearGradient>
+<radialGradient id="cyan"><stop stop-color="#00d9ed" stop-opacity=".48"/><stop offset="1" stop-color="#00d9ed" stop-opacity="0"/></radialGradient>
+<radialGradient id="violet"><stop stop-color="#8657ee" stop-opacity=".58"/><stop offset="1" stop-color="#8657ee" stop-opacity="0"/></radialGradient>
+<linearGradient id="accent"><stop stop-color="#b791ff"/><stop offset="1" stop-color="#6ef3df"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#a9b3e2" stroke-opacity=".065"/></pattern>
+<clipPath id="clip"><rect x="1" y="1" width="898" height="308" rx="24"/></clipPath>
+<filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="900" height="310" fill="url(#bg)"/><ellipse cx="720" cy="60" rx="350" ry="170" fill="url(#cyan)"><animate attributeName="cx" values="720;570;720" dur="12s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="240" cy="280" rx="370" ry="190" fill="url(#violet)"><animate attributeName="cx" values="240;430;240" dur="15s" repeatCount="indefinite"/></ellipse><rect width="900" height="310" fill="url(#grid)"/>
+<path d="M35 27H131" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/><text x="42" y="58" fill="#9edddd" font-size="13" font-family="monospace" letter-spacing="3">AI &amp; SOFTWARE ENGINEERING</text>
+<g font-family="Arial, Helvetica, sans-serif"><text x="40" y="116" font-size="45" font-weight="700" fill="#f3f3ff">Dilanga Malshan</text><text x="42" y="150" font-size="21" fill="#bcaaff">Aspiring Generative AI Engineer</text><text x="42" y="184" font-size="16" fill="#d1d8ec">Undergraduate · Building AI-powered solutions</text></g>
+<g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#d8f5f3">
+<rect x="42" y="218" width="125" height="30" rx="15" fill="#142c38" stroke="#3b7884"/><text x="104.5" y="237" text-anchor="middle">AI Applications</text>
+<rect x="179" y="218" width="125" height="30" rx="15" fill="#251e40" stroke="#6853a1"/><text x="241.5" y="237" text-anchor="middle">Backend APIs</text>
+<rect x="316" y="218" width="125" height="30" rx="15" fill="#142c38" stroke="#3b7884"/><text x="378.5" y="237" text-anchor="middle">Web Engineering</text>
+<text x="42" y="282" font-family="monospace" font-size="12" fill="#a7b3ca">SRI LANKA · LEARN / BUILD / IMPROVE</text></g>
+<g transform="translate(732 155)">
+<circle r="103" fill="#0d1226" fill-opacity=".44" stroke="#a994f0" stroke-opacity=".28"/>
+<circle r="81" fill="none" stroke="#8a79d0" stroke-opacity=".5" stroke-dasharray="3 9"/>
+<circle r="54" fill="#15223b" stroke="#77dbdc" stroke-opacity=".65"/>
+<g><ellipse rx="110" ry="42" fill="none" stroke="#80e7e4" stroke-width="1.4" stroke-opacity=".8"/><circle cx="110" cy="0" r="4" fill="#9cfff2" filter="url(#glow)"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/></g>
+<g transform="rotate(60)"><ellipse rx="99" ry="36" fill="none" stroke="#b791ff" stroke-opacity=".78"/><circle cx="-99" cy="0" r="4" fill="#d0afff" filter="url(#glow)"/><animateTransform attributeName="transform" type="rotate" from="60" to="-300" dur="25s" repeatCount="indefinite"/></g>
+<text y="9" text-anchor="middle" font-family="monospace" font-size="28" font-weight="bold" fill="#d9faff">DM</text>
+</g>
+<circle cx="562" cy="40" r="1" fill="#b7f4ff" opacity=".45"><animate attributeName="opacity" values=".25;1;.25" dur="3s" repeatCount="indefinite"/></circle><circle cx="608" cy="250" r="2" fill="#b7f4ff" opacity=".45"><animate attributeName="opacity" values=".25;1;.25" dur="4s" repeatCount="indefinite"/></circle><circle cx="850" cy="45" r="1" fill="#b7f4ff" opacity=".45"><animate attributeName="opacity" values=".25;1;.25" dur="5s" repeatCount="indefinite"/></circle><circle cx="817" cy="264" r="2" fill="#b7f4ff" opacity=".45"><animate attributeName="opacity" values=".25;1;.25" dur="6s" repeatCount="indefinite"/></circle><circle cx="498" cy="70" r="1" fill="#b7f4ff" opacity=".45"><animate attributeName="opacity" values=".25;1;.25" dur="7s" repeatCount="indefinite"/></circle><circle cx="540" cy="276" r="2" fill="#b7f4ff" opacity=".45"><animate attributeName="opacity" values=".25;1;.25" dur="8s" repeatCount="indefinite"/></circle>
+</g><rect x="1" y="1" width="898" height="308" rx="24" fill="none" stroke="#687ca8" stroke-opacity=".45"/>
+</svg>
