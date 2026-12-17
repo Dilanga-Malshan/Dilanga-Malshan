@@ -31,6 +31,12 @@ def main():
     text = readme.read_text()
     text = re.sub(r'(src="assets/expressive-official/social-2-light\.svg"[^>]*?alt=")[^"]+(")', r'\g<1>Portfolio\2', text, count=1)
     text = text.replace("assets/expressive-official/social-2-", "assets/expressive-official/portfolio-chip-")
+    marker = r'(<img src="assets/expressive-official/social-3-light\.svg"[^>]*></picture></a>)'
+    chip = '&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive-official/discord-chip-dark.svg"><img src="assets/expressive-official/discord-chip-light.svg" width="auto" alt="Discord: agentdila"></picture>'
+    if "discord-chip-light.svg" not in text:
+        text, count = re.subn(marker, lambda match: match.group(1) + chip, text, count=1)
+        if count != 1:
+            raise ValueError("Social row was not found")
     readme.write_text(text, encoding="utf-8")
 
 if __name__ == "__main__":
