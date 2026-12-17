@@ -1,0 +1,39 @@
+name: Render official Expressive preview
+on:
+  push:
+    branches: [design/expressive-official]
+    paths: [profile.json, .profile/extra.md, .github/workflows/expressive-preview.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: expressive-preview-${{ github.ref }}
+jobs:
+  render:
+    if: github.ref_name == 'design/expressive-official'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: metawka/expressive-profile
+          ref: 39d5cb035365bea9b5069d798ab1bb201aa36c61
+          path: .expressive-renderer
+          persist-credentials: false
+      - name: Generate with official renderer
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p .expressive-work
+          cp profile.json .expressive-work/
+          (cd .expressive-work && node ../.expressive-renderer/action/render.mjs)
+          mkdir -p assets/expressive-official
+          cp .expressive-work/assets/*.svg assets/expressive-official/
+          sed 's@assets/@assets/expressive-official/@g; s@https://metawka.github.io/expressive-profile/?from=Dilanga-Malshan@https://metawka.github.io/expressive-profile/@g' .expressive-work/README.md > README.md
+          cat .profile/extra.md >> README.md
+      - name: Commit preview updates
+        run: |
+          git add README.md assets/expressive-official
+          git diff --cached --quiet && exit 0
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh official Expressive preview'
+          git push origin HEAD:design/expressive-official

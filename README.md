@@ -1,15 +1,23 @@
-<h1 align="center">Hi, I'm Dilanga Malshan 👋</h1>
-<p align="center"><strong>AI &amp; Software Engineering Undergraduate | Aspiring GenAI Engineer | Passionate about building AI-powered solutions</strong></p>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;pause=1800&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Building+AI-powered+applications;Designing+reliable+backend+APIs;Turning+ideas+into+useful+software" alt="Building AI-powered applications. Designing reliable backend APIs. Turning ideas into useful software." />
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive-official/hero-dark.svg"><img src="assets/expressive-official/hero-light.svg" width="100%" alt="Hi, I&#x27;m Dilanga Malshan"></picture>
 
-<p align="center">
-  <a href="https://github.com/Dilanga-Malshan?tab=repositories"><img src="https://img.shields.io/badge/Explore_Projects-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=38BDF8" alt="Explore projects" /></a>
-  <a href="https://dilanga-malshan-portfolio.dilangamalshan15.chatgpt.site/"><img src="https://img.shields.io/badge/Portfolio-111310?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=C8F77C" alt="Visit Dilanga Malshan’s portfolio" /></a>
-  <a href="https://www.linkedin.com/in/diianga-malshan-7b5231282/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect with Dilanga Malshan on LinkedIn" /></a>
-</p>
+<a href="https://github.com/Dilanga-Malshan"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive-official/social-1-dark.svg"><img src="assets/expressive-official/social-1-light.svg" width="auto" alt="github"></picture></a>&nbsp;<a href="https://dilanga-malshan-portfolio.dilangamalshan15.chatgpt.site/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive-official/social-2-dark.svg"><img src="assets/expressive-official/social-2-light.svg" width="auto" alt="language"></picture></a>&nbsp;<a href="https://www.linkedin.com/in/diianga-malshan-7b5231282/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive-official/social-3-dark.svg"><img src="assets/expressive-official/social-3-light.svg" width="auto" alt="group"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive-official/about-dark.svg"><img src="assets/expressive-official/about-light.svg" width="100%" alt="About me"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive-official/stack-dark.svg"><img src="assets/expressive-official/stack-light.svg" width="100%" alt="Tech stack"></picture>
+
+<a href="https://github.com/Dilanga-Malshan/ai-academic-assistant-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive-official/project-ai-academic-assistant-agent-dark.svg"><img src="assets/expressive-official/project-ai-academic-assistant-agent-light.svg" width="49%" alt="ai-academic-assistant-agent"></picture></a>&nbsp;<a href="https://github.com/Dilanga-Malshan/Readme-Ai-Studio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive-official/project-readme-ai-studio-dark.svg"><img src="assets/expressive-official/project-readme-ai-studio-light.svg" width="49%" alt="Readme-Ai-Studio"></picture></a>
+
+<a href="https://github.com/Dilanga-Malshan/PORTFOLIO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive-official/project-portfolio-dark.svg"><img src="assets/expressive-official/project-portfolio-light.svg" width="49%" alt="PORTFOLIO"></picture></a>
+
+<a href="https://github.com/Dilanga-Malshan?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive-official/button-1-dark.svg"><img src="assets/expressive-official/button-1-light.svg" width="auto" alt="All repositories"></picture></a>&nbsp;&nbsp;<a href="https://dilanga-malshan-portfolio.dilangamalshan15.chatgpt.site/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive-official/button-2-dark.svg"><img src="assets/expressive-official/button-2-light.svg" width="auto" alt="Portfolio"></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/diianga-malshan-7b5231282/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive-official/button-3-dark.svg"><img src="assets/expressive-official/button-3-light.svg" width="auto" alt="LinkedIn"></picture></a>
+
+<a href="https://metawka.github.io/expressive-profile/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive-official/credit-dark.svg"><img src="assets/expressive-official/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
+
+</div>
+
 
 ## GitHub contributions
 
@@ -20,32 +28,6 @@
     <img src="assets/contribution-snake.svg" alt="Dilanga Malshan’s GitHub contribution calendar with a snake animation, contribution totals, active days, busiest day, and monthly activity" width="100%" />
   </picture>
 </p>
-
-## About
-
-I build AI-powered applications, backend APIs, and web experiences, with a focus on solving practical problems through reliable software. Based in **Sri Lanka** 🇱🇰.
-
-- **AI engineering** — LLM applications, AI agents, and structured outputs with LangChain and LangGraph.
-- **Backend development** — APIs and data workflows with FastAPI, Pydantic, SQLAlchemy, and PostgreSQL.
-- **Web & mobile** — Angular and TypeScript applications, with an interest in Flutter.
-- **Code quality** — Testing and maintainable Python with pytest and Ruff.
-
-## Tech stack
-
-<table>
-<tr><td><strong>Languages</strong></td><td><img src="https://skillicons.dev/icons?i=python,js,ts,dart&amp;theme=dark" alt="Python · JavaScript · TypeScript · Dart" /><br /><sub>Python · JavaScript · TypeScript · Dart</sub></td></tr>
-<tr><td><strong>AI &amp; LLMs</strong></td><td><img src="https://img.shields.io/badge/LangChain-0D1117?style=for-the-badge&amp;logo=langchain&amp;logoColor=38BDF8" alt="LangChain" />
-<img src="https://img.shields.io/badge/LangGraph-0D1117?style=for-the-badge&amp;logo=langgraph&amp;logoColor=38BDF8" alt="LangGraph" />
-<img src="https://img.shields.io/badge/OpenAI%20API-0D1117?style=for-the-badge&amp;logo=openai&amp;logoColor=38BDF8" alt="OpenAI API" />
-<img src="https://img.shields.io/badge/Ollama-0D1117?style=for-the-badge&amp;logo=ollama&amp;logoColor=38BDF8" alt="Ollama" /><br /><sub>LangChain · LangGraph · OpenAI API · Ollama</sub></td></tr>
-<tr><td><strong>Backend &amp; data</strong></td><td><img src="https://skillicons.dev/icons?i=fastapi,postgres&amp;theme=dark" alt="FastAPI · PostgreSQL" /><br /><sub>FastAPI · PostgreSQL</sub></td></tr> 
-<tr><td><strong>Validation &amp; ORM</strong></td><td><img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&amp;logo=pydantic&amp;logoColor=white" alt="Pydantic" /> <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&amp;logo=sqlalchemy&amp;logoColor=white" alt="SQLAlchemy" /></td></tr>
-<tr><td><strong>Frontend &amp; mobile</strong></td><td><img src="https://skillicons.dev/icons?i=angular,html,css,flutter&amp;theme=dark" alt="Angular · HTML · CSS · Flutter" /><br /><sub>Angular · HTML · CSS · Flutter</sub></td></tr>
-<tr><td><strong>Developer tools</strong></td><td><img src="https://skillicons.dev/icons?i=git,github,vscode&amp;theme=dark" alt="Git, GitHub, and VS Code" /><br /><sub>Git · GitHub · VS Code</sub></td></tr>
-<tr><td><strong>Testing &amp; linting</strong></td><td><img src="https://img.shields.io/badge/pytest-0D1117?style=for-the-badge&amp;logo=pytest&amp;logoColor=38BDF8" alt="pytest" /> <img src="https://img.shields.io/badge/Ruff-0D1117?style=for-the-badge&amp;logo=ruff&amp;logoColor=D7FF64" alt="Ruff" /></td></tr>
-<tr><td><strong>Software &amp; Design Tools</strong></td><td><img src="https://skillicons.dev/icons?i=androidstudio,idea,pycharm,webstorm&amp;theme=dark" alt="Android Studio, IntelliJ IDEA, PyCharm, and WebStorm" /><br /><sub>Android Studio · IntelliJ IDEA · PyCharm · WebStorm</sub></td></tr>
-</table>
-
 
 ## GitHub stats
 

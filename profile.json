@@ -1,0 +1,281 @@
+{
+  "version": 1,
+  "login": "Dilanga-Malshan",
+  "seed": "#586CB1",
+  "seedFromAvatar": false,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [
+    "wave",
+    "stats",
+    "streak"
+  ],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Dilanga Malshan",
+    "subtitle": "AI & Software Engineering Undergraduate · Aspiring GenAI Engineer",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Sri Lanka"
+      },
+      {
+        "icon": "code",
+        "label": "Developer"
+      },
+      {
+        "icon": "terminal",
+        "label": "AI Engineering"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "code",
+        "label": "AI & LLM applications"
+      },
+      {
+        "icon": "deployed_code",
+        "label": "Backend APIs & data workflows"
+      },
+      {
+        "icon": "code",
+        "label": "Web & mobile development"
+      },
+      {
+        "icon": "monitoring",
+        "label": "Testing & code quality"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Languages",
+        "items": [
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
+          },
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:dart",
+            "label": "Dart"
+          }
+        ]
+      },
+      {
+        "title": "AI & LLMs",
+        "items": [
+          {
+            "icon": "code",
+            "label": "LangChain"
+          },
+          {
+            "icon": "code",
+            "label": "LangGraph"
+          },
+          {
+            "icon": "code",
+            "label": "OpenAI API"
+          },
+          {
+            "icon": "terminal",
+            "label": "Ollama"
+          }
+        ]
+      },
+      {
+        "title": "Backend & data",
+        "items": [
+          {
+            "icon": "code",
+            "label": "FastAPI"
+          },
+          {
+            "icon": "brand:postgresql",
+            "label": "PostgreSQL"
+          },
+          {
+            "icon": "code",
+            "label": "Pydantic"
+          },
+          {
+            "icon": "deployed_code",
+            "label": "SQLAlchemy"
+          }
+        ]
+      },
+      {
+        "title": "Web & mobile",
+        "items": [
+          {
+            "icon": "code",
+            "label": "Angular"
+          },
+          {
+            "icon": "brand:html5",
+            "label": "HTML"
+          },
+          {
+            "icon": "brand:css",
+            "label": "CSS"
+          },
+          {
+            "icon": "brand:flutter",
+            "label": "Flutter"
+          }
+        ]
+      },
+      {
+        "title": "Developer tools & QA",
+        "items": [
+          {
+            "icon": "brand:github",
+            "label": "Git & GitHub"
+          },
+          {
+            "icon": "code",
+            "label": "VS Code"
+          },
+          {
+            "icon": "monitoring",
+            "label": "pytest"
+          },
+          {
+            "icon": "terminal",
+            "label": "Ruff"
+          }
+        ]
+      },
+      {
+        "title": "IDEs",
+        "items": [
+          {
+            "icon": "brand:android",
+            "label": "Android Studio"
+          },
+          {
+            "icon": "code",
+            "label": "IntelliJ IDEA"
+          },
+          {
+            "icon": "code",
+            "label": "PyCharm"
+          },
+          {
+            "icon": "code",
+            "label": "WebStorm"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "ai-academic-assistant-agent",
+      "Readme-Ai-Studio",
+      "PORTFOLIO"
+    ],
+    "overrides": {
+      "ai-academic-assistant-agent": {
+        "text": "Document-aware academic assistant with RAG and human approval",
+        "icon": "psychology"
+      },
+      "Readme-Ai-Studio": {
+        "text": "AI-powered GitHub README editor with live preview",
+        "icon": "terminal"
+      },
+      "PORTFOLIO": {
+        "text": "Personal developer portfolio",
+        "icon": "palette"
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:github",
+        "url": "https://github.com/Dilanga-Malshan"
+      },
+      {
+        "icon": "language",
+        "url": "https://dilanga-malshan-portfolio.dilangamalshan15.chatgpt.site/"
+      },
+      {
+        "icon": "group",
+        "url": "https://www.linkedin.com/in/diianga-malshan-7b5231282/"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "https://github.com/Dilanga-Malshan?tab=repositories",
+        "style": "filled"
+      },
+      {
+        "icon": "language",
+        "label": "Portfolio",
+        "url": "https://dilanga-malshan-portfolio.dilangamalshan15.chatgpt.site/",
+        "style": "tonal"
+      },
+      {
+        "icon": "group",
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/diianga-malshan-7b5231282/",
+        "style": "tonal"
+      }
+    ],
+    "card": false
+  }
+}
