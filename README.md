@@ -1,6 +1,20 @@
 <p align="center">
-  <img src="assets/aurora-hero.svg" alt="Dilanga Malshan — AI and Software Engineering Undergraduate, Aspiring GenAI Engineer" width="100%" />
+  <img src="assets/aurora-dashboard.svg" width="100%" alt="Dilanga Malshan — AI and Software Engineering Undergraduate. Animated dashboard with public repository statistics, skills, contribution snake and featured projects." />
 </p>
+
+<p align="center">
+  <a href="https://dilanga-malshan-portfolio.dilangamalshan15.chatgpt.site/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/diianga-malshan-7b5231282/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Dilanga-Malshan?tab=repositories"><b>All repositories</b></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Dilanga-Malshan/ai-academic-assistant-agent">AI Academic Assistant</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Dilanga-Malshan/Readme-Ai-Studio">README.AI Studio</a>
+</p>
+
+<details>
+<summary>Full profile details, GitHub streak and alternate statistics</summary>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;pause=1800&amp;color=80E7E4&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Building+AI-powered+applications;Designing+reliable+backend+APIs;Turning+ideas+into+useful+software" alt="Building AI-powered applications. Designing reliable backend APIs. Turning ideas into useful software." />
@@ -73,3 +87,5 @@ I build AI-powered applications, backend APIs, and web experiences, with a focus
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:101425,50:514192,100:80E7E4&amp;height=100&amp;section=footer" alt="" width="100%" />
 </p>
+
+</details>
