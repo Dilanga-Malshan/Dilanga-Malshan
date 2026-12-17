@@ -1,20 +1,42 @@
-<p align="center">
-  <img src="assets/aurora-dashboard.svg" width="100%" alt="Dilanga Malshan — AI and Software Engineering Undergraduate. Animated dashboard with public repository statistics, skills, contribution snake and featured projects." />
-</p>
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive/hero-dark.svg" /><img src="assets/expressive/hero-light.svg" alt="Dilanga Malshan — AI &amp; Software Engineering undergraduate" width="100%" /></picture>
+
+<a href="https://github.com/Dilanga-Malshan?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive/github-dark.svg" /><img src="assets/expressive/github-light.svg" alt="Explore repositories" width="30.8%" /></picture></a> <a href="https://dilanga-malshan-portfolio.dilangamalshan15.chatgpt.site/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive/portfolio-dark.svg" /><img src="assets/expressive/portfolio-light.svg" alt="Visit portfolio" width="30.8%" /></picture></a> <a href="https://www.linkedin.com/in/diianga-malshan-7b5231282/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive/linkedin-dark.svg" /><img src="assets/expressive/linkedin-light.svg" alt="Connect on LinkedIn" width="30.8%" /></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive/about-dark.svg" /><img src="assets/expressive/about-light.svg" alt="About my work and interests" width="100%" /></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive/stack-dark.svg" /><img src="assets/expressive/stack-light.svg" alt="Technology stack" width="100%" /></picture>
+
+</div>
+
+## Featured projects
 
 <p align="center">
-  <a href="https://dilanga-malshan-portfolio.dilangamalshan15.chatgpt.site/"><b>Portfolio</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/diianga-malshan-7b5231282/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Dilanga-Malshan?tab=repositories"><b>All repositories</b></a>
+<a href="https://github.com/Dilanga-Malshan/ai-academic-assistant-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive/academic-dark.svg" /><img src="assets/expressive/academic-light.svg" alt="AI Academic Assistant Agent" width="49%" /></picture></a>
+<a href="https://github.com/Dilanga-Malshan/Readme-Ai-Studio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expressive/readme-dark.svg" /><img src="assets/expressive/readme-light.svg" alt="README.AI Studio" width="49%" /></picture></a>
 </p>
 
+## Contribution activity
+
 <p align="center">
-  <a href="https://github.com/Dilanga-Malshan/ai-academic-assistant-agent">AI Academic Assistant</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Dilanga-Malshan/Readme-Ai-Studio">README.AI Studio</a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dilanga-Malshan/Dilanga-Malshan/main/assets/contribution-snake-dark.svg" /><img src="https://raw.githubusercontent.com/Dilanga-Malshan/Dilanga-Malshan/main/assets/contribution-snake.svg" width="100%" alt="Animated contribution snake and contribution activity totals" /></picture>
 </p>
+
+## GitHub statistics
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Dilanga-Malshan&amp;show_icons=true&amp;hide_border=true&amp;bg_color=21242F&amp;title_color=B0C6FF&amp;icon_color=8EDCC9&amp;text_color=EEF0FC" /><img src="https://github-readme-stats.vercel.app/api?username=Dilanga-Malshan&amp;show_icons=true&amp;hide_border=true&amp;bg_color=F5F3FD&amp;title_color=385B95&amp;icon_color=21665A&amp;text_color=1A1B22" alt="GitHub statistics" width="49%"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Dilanga-Malshan&amp;layout=compact&amp;hide_border=true&amp;bg_color=21242F&amp;title_color=B0C6FF&amp;text_color=EEF0FC" /><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dilanga-Malshan&amp;layout=compact&amp;hide_border=true&amp;bg_color=F5F3FD&amp;title_color=385B95&amp;text_color=1A1B22" alt="Most used languages in public repositories" width="49%"/></picture>
+</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Dilanga-Malshan&amp;theme=github-dark-blue&amp;hide_border=true" /><img src="https://streak-stats.demolab.com?user=Dilanga-Malshan&amp;hide_border=true" alt="GitHub streak" /></picture></p>
+
+<sub>Language statistics reflect public repository code, not proficiency. External statistics services may occasionally be unavailable.</sub>
 
 <details>
-<summary>Full profile details, GitHub streak and alternate statistics</summary>
+<summary>Full text profile and accessible technology details</summary>
+
+
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;pause=1800&amp;color=80E7E4&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Building+AI-powered+applications;Designing+reliable+backend+APIs;Turning+ideas+into+useful+software" alt="Building AI-powered applications. Designing reliable backend APIs. Turning ideas into useful software." />
@@ -87,5 +109,7 @@ I build AI-powered applications, backend APIs, and web experiences, with a focus
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:101425,50:514192,100:80E7E4&amp;height=100&amp;section=footer" alt="" width="100%" />
 </p>
+
+
 
 </details>
