@@ -4,16 +4,23 @@ import sys
 from pathlib import Path
 from xml.etree import ElementTree
 
-CSS = """
-.robot-orbit{transform-box:view-box;transform-origin:150px 150px;animation:robot-orbit 14s linear infinite;}
-@keyframes robot-orbit{to{transform:rotate(360deg)}}
+SPARKLE_CSS = """
+.robot-sparkle-panel{transform-box:fill-box;transform-origin:center;animation:robot-panel 4.5s ease-in-out infinite;}
+.robot-sparkle{transform-box:fill-box;transform-origin:center;animation:robot-twinkle 3s ease-in-out infinite;}
+.robot-sparkle-float{animation:robot-sparkle-float 3.5s ease-in-out infinite;}
+@keyframes robot-panel{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}
+@keyframes robot-twinkle{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.3;transform:scale(.72)}}
+@keyframes robot-sparkle-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media(prefers-reduced-motion:reduce){.robot-sparkle-panel,.robot-sparkle,.robot-sparkle-float{animation:none!important}}
+"""
+CSS = SPARKLE_CSS + """
 .robot-float{animation:robot-float 3s ease-in-out infinite;}
 .robot-eye{transform-box:fill-box;transform-origin:center;animation:robot-blink 3.2s infinite;}
 .robot-signal{transform-box:fill-box;transform-origin:center;animation:robot-signal 2.4s ease-in-out infinite;}
 @keyframes robot-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 @keyframes robot-blink{0%,91%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
 @keyframes robot-signal{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.65;transform:scale(.84)}}
-@media(prefers-reduced-motion:reduce){.robot-float,.robot-eye,.robot-signal,.robot-orbit{animation:none!important}}
+@media(prefers-reduced-motion:reduce){.robot-float,.robot-eye,.robot-signal{animation:none!important}}
 """
 
 def robot(theme):
@@ -34,19 +41,18 @@ def robot(theme):
 </g></g>'''
 
 def surround(theme):
-    panel, outline, accent, secondary = (
-        ("#26314e","#4b5c8d","#b6c4ff","#e3bada")
-        if theme=="dark" else ("#dce1ff","#a9b6e4","#4c5c92","#8b6488")
+    panel, mint, violet, small = (
+        ("#344479","#a5f2dd","#e3bada","#b6c4ff")
+        if theme=="dark" else ("#dce1ff","#287368","#8b6488","#4c5c92")
     )
-    return f'''<g aria-hidden="true">
-<circle cx="150" cy="150" r="96" fill="{panel}"/>
-<circle cx="150" cy="150" r="107" fill="none" stroke="{outline}" stroke-width="1.6"/>
-<g class="robot-orbit">
-<path d="M150 43A107 107 0 0 1 257 150" fill="none" stroke="{accent}" stroke-width="4" stroke-linecap="round"/>
-<path d="M150 257A107 107 0 0 1 43 150" fill="none" stroke="{secondary}" stroke-width="4" stroke-linecap="round"/>
-<circle cx="257" cy="150" r="5.5" fill="{accent}"/>
-<circle cx="43" cy="150" r="4.5" fill="{secondary}"/>
-</g></g>'''
+    return f'''<g aria-hidden="true" data-avatar-surround="sparkles">
+<rect class="robot-sparkle-panel" x="55" y="55" width="190" height="190" rx="62" fill="{panel}"/>
+<g class="robot-sparkle-float"><path class="robot-sparkle" d="M60 63l5 13 13 5-13 5-5 13-5-13-13-5 13-5z" fill="{mint}"/></g>
+<g class="robot-sparkle-float" style="animation-delay:-1s"><path class="robot-sparkle" style="animation-delay:-.8s" d="M235 57l5 12 12 5-12 5-5 12-5-12-12-5 12-5z" fill="{violet}"/></g>
+<g class="robot-sparkle-float" style="animation-delay:-2s"><path class="robot-sparkle" style="animation-delay:-1.5s" d="M237 204l6 14 14 6-14 6-6 14-6-14-14-6 14-6z" fill="{mint}"/></g>
+<circle class="robot-sparkle" style="animation-delay:-1s" cx="61" cy="221" r="5" fill="{small}"/>
+<circle class="robot-sparkle" style="animation-delay:-2s" cx="82" cy="238" r="3" fill="{violet}"/>
+</g>'''
 
 def patch(svg, theme):
     # The upstream renderer draws the spinning avatar border, then the
@@ -58,6 +64,9 @@ def patch(svg, theme):
         # filled interior shape rather than the clipping definition.
         fallback_border=r'<path class="spin" d="M150\.0 38\.0[^>]*?/>\s*<path d="M150\.0 52\.0[^>]*?/>'
         svg,count=re.subn(fallback_border,lambda _:surround(theme),svg,count=1,flags=re.S)
+    if not count:
+        old=r'<g aria-hidden="true">\s*<circle cx="150" cy="150" r="96"[^>]*?/>.*?<g class="robot-orbit">.*?</g></g>'
+        svg,count=re.subn(old,lambda _:surround(theme),svg,count=1,flags=re.S)
     if count!=1:
         raise RuntimeError("Could not locate upstream avatar surround")
     if 'aria-label="Animated AI assistant robot"' not in svg:
@@ -70,8 +79,8 @@ def patch(svg, theme):
             raise RuntimeError("Could not locate official hero avatar")
         svg=svg.replace("</style>",CSS+"</style>",1)
     else:
-        # Upgrade the currently published custom avatar without duplicating its animation CSS.
-        svg=svg.replace("</style>",'.robot-orbit{transform-box:view-box;transform-origin:150px 150px;animation:robot-orbit 14s linear infinite;}@keyframes robot-orbit{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.robot-orbit{animation:none!important}}</style>',1)
+        # Upgrade previously generated robot while preserving its existing movement.
+        svg=svg.replace("</style>",SPARKLE_CSS+"</style>",1)
     ElementTree.fromstring(svg)
     return svg
 
@@ -83,4 +92,5 @@ def main():
 
 if __name__=="__main__":
     main()
+
 
