@@ -2,7 +2,7 @@ name: Render official Expressive preview
 on:
   push:
     branches: [design/expressive-official]
-    paths: [profile.json, .profile/extra.md, .github/workflows/expressive-preview.yml, .github/scripts/render-expressive-contributions.py]
+    paths: [profile.json, .profile/extra.md, .github/workflows/expressive-preview.yml, .github/scripts/render-expressive-contributions.py, .github/scripts/render-expressive-robot.py]
   workflow_dispatch:
 permissions:
   contents: write
@@ -29,6 +29,7 @@ jobs:
           (cd .expressive-work && node ../.expressive-renderer/action/render.mjs)
           mkdir -p assets/expressive-official
           cp .expressive-work/assets/*.svg assets/expressive-official/
+          python3 .github/scripts/render-expressive-robot.py assets/expressive-official
           sed 's@assets/@assets/expressive-official/@g; s@https://metawka.github.io/expressive-profile/?from=Dilanga-Malshan@https://metawka.github.io/expressive-profile/@g' .expressive-work/README.md > README.md
           git fetch --no-tags origin main
           mkdir -p .expressive-contributions
