@@ -24,10 +24,13 @@ def main():
     out = Path(sys.argv[1])
     for mode in ("light","dark"):
         file = out / f"social-2-{mode}.svg"
-        file.write_text(shorten(file.read_text()), encoding="utf-8")
+        short = shorten(file.read_text())
+        file.write_text(short, encoding="utf-8")
+        (out / f"portfolio-chip-{mode}.svg").write_text(short, encoding="utf-8")
     readme = Path(sys.argv[2])
     text = readme.read_text()
     text = re.sub(r'(src="assets/expressive-official/social-2-light\.svg"[^>]*?alt=")[^"]+(")', r'\g<1>Portfolio\2', text, count=1)
+    text = text.replace("assets/expressive-official/social-2-", "assets/expressive-official/portfolio-chip-")
     readme.write_text(text, encoding="utf-8")
 
 if __name__ == "__main__":
