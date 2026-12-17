@@ -2,7 +2,7 @@ name: Refresh Expressive profile
 on:
   push:
     branches: [main]
-    paths: [profile.json, .profile/extra.md, .github/workflows/expressive-profile.yml, .github/scripts/render-expressive-contributions.py, .github/scripts/render-expressive-robot.py]
+    paths: [profile.json, .profile/extra.md, .github/workflows/expressive-profile.yml, .github/scripts/render-expressive-contributions.py, .github/scripts/render-expressive-robot.py, .github/scripts/shorten-portfolio.py]
   schedule:
     - cron: '45 1 * * *'
   workflow_dispatch:
@@ -33,6 +33,7 @@ jobs:
           cp .expressive-work/assets/*.svg assets/expressive-official/
           python3 .github/scripts/render-expressive-robot.py assets/expressive-official
           sed 's@assets/@assets/expressive-official/@g; s@https://metawka.github.io/expressive-profile/?from=Dilanga-Malshan@https://metawka.github.io/expressive-profile/@g' .expressive-work/README.md > README.md
+          python3 .github/scripts/shorten-portfolio.py assets/expressive-official README.md
           git fetch --no-tags origin main
           mkdir -p .expressive-contributions
           git show FETCH_HEAD:assets/contribution-snake.svg > .expressive-contributions/contribution-snake.svg
