@@ -3,7 +3,7 @@ name: Contribution snake
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/contribution-snake.yml', '.github/scripts/generate-aurora.py']
+    paths: ['.github/workflows/contribution-snake.yml']
   schedule:
     - cron: '23 1 * * *'
   workflow_dispatch:
@@ -142,14 +142,9 @@ jobs:
               path.write_text(svg, encoding="utf-8")
           PY
 
-      - name: Refresh unified Aurora dashboard
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: python3 .github/scripts/generate-aurora.py
-
       - name: Commit updated animation
         run: |
-          git add assets/contribution-snake.svg assets/contribution-snake-dark.svg assets/aurora-dashboard.svg
+          git add assets/contribution-snake.svg assets/contribution-snake-dark.svg
           if git diff --cached --quiet; then
             exit 0
           fi
