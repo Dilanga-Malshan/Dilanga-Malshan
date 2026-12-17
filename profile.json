@@ -18,9 +18,7 @@
     "buttons"
   ],
   "hidden": [
-    "wave",
-    "stats",
-    "streak"
+    "wave"
   ],
   "hero": {
     "greeting": "Hi, I'm",
@@ -220,9 +218,9 @@
     "fork": "Fork"
   },
   "stats": {
-    "title": "GitHub activity",
+    "title": "GitHub stats",
     "stars": "Stars earned",
-    "contributions": "Contributions this year",
+    "contributions": "Contributions (past year)",
     "repos": "Public repos",
     "followers": "Followers",
     "calendar": "Last 21 days",
@@ -231,9 +229,9 @@
     "showLanguages": true
   },
   "streak": {
-    "title": "Streak",
+    "title": "GitHub streak",
     "current": "Current streak",
-    "longest": "Longest this year",
+    "longest": "Longest in past year",
     "days": "days"
   },
   "socials": {

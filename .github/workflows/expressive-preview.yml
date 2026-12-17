@@ -2,7 +2,7 @@ name: Render official Expressive preview
 on:
   push:
     branches: [design/expressive-official]
-    paths: [profile.json, .profile/extra.md, .github/workflows/expressive-preview.yml]
+    paths: [profile.json, .profile/extra.md, .github/workflows/expressive-preview.yml, .github/scripts/render-expressive-contributions.py]
   workflow_dispatch:
 permissions:
   contents: write
@@ -30,7 +30,21 @@ jobs:
           mkdir -p assets/expressive-official
           cp .expressive-work/assets/*.svg assets/expressive-official/
           sed 's@assets/@assets/expressive-official/@g; s@https://metawka.github.io/expressive-profile/?from=Dilanga-Malshan@https://metawka.github.io/expressive-profile/@g' .expressive-work/README.md > README.md
-          cat .profile/extra.md >> README.md
+          git fetch --no-tags origin main
+          mkdir -p .expressive-contributions
+          git show FETCH_HEAD:assets/contribution-snake.svg > .expressive-contributions/contribution-snake.svg
+          git show FETCH_HEAD:assets/contribution-snake-dark.svg > .expressive-contributions/contribution-snake-dark.svg
+          python3 .github/scripts/render-expressive-contributions.py .expressive-contributions assets/expressive-official
+          python3 - <<'PY'
+          from pathlib import Path
+          readme = Path("README.md")
+          markup = readme.read_text()
+          marker = '<a href="https://github.com/Dilanga-Malshan?tab=repositories">'
+          extra = Path(".profile/extra.md").read_text()
+          if marker not in markup:
+              raise RuntimeError("Expected repository button not found")
+          readme.write_text(markup.replace(marker, extra + "\n\n" + marker, 1))
+          PY
       - name: Commit preview updates
         run: |
           git add README.md assets/expressive-official
